@@ -1,0 +1,167 @@
+<!doctype html><html><head><meta charset="utf-8"><title>Wedding invitation preview</title><meta name="viewport" content="width=device-width,initial-scale=1"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Amiri:wght@400;700&family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@400;500;600&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Cinzel:wght@400;500&display=swap" rel="stylesheet"><link href="https://fonts.googleapis.com/css2?family=Cinzel+Decorative:wght@700&display=swap" rel="stylesheet"><style>*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:'Cormorant Garamond',Georgia,serif;font-size:21px;line-height:1.55;text-align:center;background:#f8f3e7;color:#173f35}
+section,.cover{padding:64px 24px;display:flex;flex-direction:column;align-items:center;gap:16px}
+section>p,article p{max-width:34rem}
+.green,.cover{background:#0f3b30;color:#f6eedb}
+.cover{min-height:100vh;justify-content:center}
+.frame{border:1px solid #c9a45c;outline:1px solid #c9a45c;outline-offset:6px;padding:48px 22px;max-width:30rem;display:flex;flex-direction:column;align-items:center;gap:20px}
+.ar{font-family:'Amiri',serif;font-size:32px;line-height:2;direction:rtl;color:#d9b76e}
+.big{font-size:40px}
+.lead{font-size:24px;font-style:italic}
+h1,h2,h3{font-weight:600;line-height:1.2}
+h1{font-size:40px;color:#96722d}h2{font-size:34px}h3{font-size:27px}
+.with{font-style:italic;font-size:28px}
+.label{font-size:15px;letter-spacing:.18em;text-transform:uppercase;color:#96722d}
+.green .label{color:#d9b76e}
+.name{font-size:25px}
+.rule{color:#c9a45c}
+article{width:100%;max-width:30rem;border:1px solid #c9a45c;padding:32px 18px;display:flex;flex-direction:column;align-items:center;gap:12px}
+a{color:#96722d}
+button{font:600 20px 'Cormorant Garamond',serif;background:#d9b76e;color:#0f3b30;border:0;border-radius:40px;padding:12px 30px;cursor:pointer}
+section{position:relative;padding:96px 34px;gap:22px}
+section::before{content:"";position:absolute;inset:16px;border:1px solid #c9a45c88;pointer-events:none}
+section::after{content:"❖";position:absolute;top:30px;color:#c9a45c;font-size:18px}
+.green,.cover{background:radial-gradient(circle at 50% 0,#1b5644,#0f3b30 70%)}
+.frame{border-radius:200px 200px 8px 8px;padding:80px 22px 48px}
+.rule{display:flex;align-items:center;gap:12px}
+.rule::before,.rule::after{content:"";width:64px;height:1px;background:linear-gradient(90deg,transparent,#c9a45c)}
+.rule::after{transform:scaleX(-1)}
+h2::after{content:"· ✧ ·";display:block;font-size:20px;color:#c9a45c;margin-top:10px}
+article{border-radius:160px 160px 8px 8px;padding:56px 18px 36px;outline:1px solid #c9a45c66;outline-offset:5px;margin-top:10px}
+.petals{position:fixed;inset:0;overflow:hidden;pointer-events:none;z-index:5}
+.petals i{position:absolute;top:-30px;width:14px;height:19px;border-radius:100% 0 100% 0;opacity:0;animation:fall linear 2 both}
+@keyframes fall{0%{transform:translate(0,0) rotate(0);opacity:.95}50%{transform:translate(35px,55vh) rotate(220deg)}100%{transform:translate(-20px,110vh) rotate(460deg);opacity:0}}
+@media(prefers-reduced-motion:reduce){.petals{display:none}}
+.intro{min-height:100vh;display:flex;align-items:center;justify-content:center;padding:24px 20px;background:radial-gradient(circle at 50% 50%,#214a3d,#102d27 70%);color:#f6eedb}
+.card{position:relative;width:100%;max-width:440px;border:1px solid #c9a45c;outline:1px solid #c9a45c44;outline-offset:8px;padding:56px 18px 32px;display:flex;flex-direction:column;align-items:center;gap:24px}
+.card::before,.card::after{content:"✧";position:absolute;color:#c9a45c;font-size:30px;line-height:1}
+.card::before{top:22px;left:18px}.card::after{bottom:18px;right:18px}
+.star{color:#c9a45c;font-size:40px;line-height:1}
+.intro h1{color:#f6eedb;font-size:30px;font-weight:400}
+.intro p:not(.ar){font-size:18px;color:#ded5bd}
+.kick{font:600 11px 'DM Sans',sans-serif;letter-spacing:.3em;color:#c9a45c}
+button.open{border-radius:0;font:500 13px 'DM Sans',sans-serif;letter-spacing:.12em;padding:20px 32px}
+/* three-tone theme: emerald, ivory, champagne gold */
+body{background:#f7f0df}
+section{margin:0;padding:88px 36px;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 4L27 17L40 22L27 27L22 40L17 27L4 22L17 17Z' fill='none' stroke='%23c5a25e' stroke-opacity='.13'/%3E%3C/svg%3E"),linear-gradient(180deg,#fbf7ec,#f1e4c6);color:#173f35}
+section.green{background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='44' height='44'%3E%3Cpath d='M22 4L27 17L40 22L27 27L22 40L17 27L4 22L17 17Z' fill='none' stroke='%23c5a25e' stroke-opacity='.12'/%3E%3C/svg%3E"),radial-gradient(circle at 50% 45%,#245241,#102d27 75%);color:#f6eedb;border-block:4px double #c9a45c}
+section::before{content:"✧";display:flex;align-items:flex-start;padding:8px 10px;inset:18px;border:1px solid #c9a45c;outline:1px solid #c9a45c55;outline-offset:6px;font-size:26px;line-height:1}
+section::after{content:"✧";top:auto;bottom:26px;right:28px;font-size:26px;line-height:1}
+article{border-radius:0;margin-top:14px;padding:40px 18px;background:#fffaf0;border:1px solid #c9a45c;outline:4px solid #f1e4c6;box-shadow:0 0 0 5px #c9a45c,0 14px 30px #173f3522;position:relative}
+article::before{content:"✦";position:absolute;top:-22px;background:#fffaf0;border:1px solid #c9a45c;border-radius:50%;width:40px;height:40px;color:#a98237}
+article+article{margin-top:26px}
+.label{display:flex;align-items:center;gap:10px}
+.label::before,.label::after{content:"◆";font-size:7px;color:#c9a45c}
+h2::after{content:"◇ ◆ ◇";font-size:13px;letter-spacing:6px;margin-top:16px}
+h1{color:#8c6a27}.intro h1{color:#f6eedb}
+.name{width:100%;max-width:17rem;padding:4px 0;border-bottom:1px solid #c9a45c55}
+a{border:1px solid #c9a45c;padding:8px 18px;text-decoration:none;color:#173f35;font-size:18px}
+.petals svg{position:absolute;top:-45px;height:auto;opacity:0;animation:drift ease-in-out 2 both}
+@keyframes drift{0%{transform:translate(0,0) rotate(-30deg) rotateY(0);opacity:0}8%{opacity:.85}35%{transform:translate(30px,35vh) rotate(40deg) rotateY(130deg)}70%{transform:translate(-22px,75vh) rotate(-15deg) rotateY(260deg);opacity:.8}100%{transform:translate(18px,110vh) rotate(60deg) rotateY(360deg);opacity:0}}
+h1{font-family:'Great Vibes',cursive;font-weight:400;font-size:46px;line-height:1.3}
+.intro h1{font-family:'Cormorant Garamond',serif;font-size:30px}
+.with{font-family:'Great Vibes',cursive;font-style:normal;font-size:30px;color:#a98237}
+h2,h3{font-family:'Cinzel','Cormorant Garamond',serif;font-weight:500}
+h2{font-size:27px}h3{font-size:21px;line-height:1.45}
+.label{font-family:'Cinzel',serif;font-size:13px}
+section h1{font-family:'Cinzel Decorative','Cinzel',serif;font-weight:700;text-transform:uppercase;font-size:clamp(26px,8.4vw,42px);line-height:1.35;letter-spacing:.04em;max-width:100%;padding:14px 0;color:#8c6a27;background:linear-gradient(180deg,#b38a3c,#6f511a);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;border-block:1px solid #c9a45c}
+section h1{font-family:'Cinzel',serif;font-weight:500;font-size:clamp(23px,7vw,34px);line-height:1.45;letter-spacing:.06em;padding:0;border:0;background:none;-webkit-text-fill-color:currentColor;color:#173f35}
+section.small{padding:40px 30px;gap:14px}
+section.small::before{inset:10px;content:"";padding:0}
+section.small::after{content:none}
+.small .label{flex-wrap:wrap;justify-content:center;line-height:1.8}
+.small .label::before,.small .label::after{content:none}
+.people{display:grid;grid-template-columns:1fr 1fr;gap:6px 14px;font-size:17px;max-width:24rem}
+main:not(.intro)>section{animation:reveal 1.4s ease both}
+@keyframes reveal{from{opacity:0;transform:translateY(28px)}to{opacity:1;transform:none}}
+.intro .open:active{transform:scale(.97)}
+@media(prefers-reduced-motion:reduce){main:not(.intro)>section{animation:none}}
+main:not(.intro)>section{animation:none}
+.intro.turn{position:fixed;inset:0;z-index:10;overflow:hidden;pointer-events:none;transform-origin:left center;backface-visibility:hidden;animation:book 1.8s cubic-bezier(.6,.05,.3,1) forwards}
+@keyframes book{0%{transform:perspective(1600px) rotateY(0);box-shadow:0 0 0 #0000}50%{box-shadow:30px 0 60px #0008}100%{transform:perspective(1600px) rotateY(-100deg);box-shadow:10px 0 30px #0004}}
+@media(prefers-reduced-motion:reduce){.intro.turn{animation:fade .4s forwards}}
+@keyframes fade{to{opacity:0}}
+</style></head><body><div id="root"></div><script src="https://cdnjs.cloudflare.com/ajax/libs/react/18.3.1/umd/react.production.min.js"></script><script src="https://cdnjs.cloudflare.com/ajax/libs/react-dom/18.3.1/umd/react-dom.production.min.js"></script><script>"use strict";
+const { useEffect, useMemo, useState } = React;
+const MapPin = () => React.createElement("span", { "aria-hidden": "true" }, "\u2316");
+const CalendarDays = () => React.createElement("span", { "aria-hidden": "true" }, "\u25A6");
+const Clock3 = () => React.createElement("span", { "aria-hidden": "true" }, "\u25F7");
+const Heart = () => React.createElement("span", { "aria-hidden": "true" }, "\u2661");
+const ArrowDown = () => React.createElement("span", { "aria-hidden": "true" }, "\u2193");
+const Send = () => React.createElement("span", { "aria-hidden": "true" }, "\u27A4");
+const Check = () => React.createElement("span", { "aria-hidden": "true" }, "\u2713");
+const Sparkles = () => React.createElement("span", { "aria-hidden": "true" }, "\u2727");
+const map = q => `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(q)}`;
+const Rule = () => React.createElement("div", { className: "rule" }, "\u2726");
+const Petals = () => React.createElement("div", { className: "petals", "aria-hidden": "true" }, Array.from({ length: 28 }, (_, i) => React.createElement("svg", { key: i, viewBox: "0 0 30 36", style: { left: (i * 37) % 100 + "%", animationDelay: (i % 10) * 0.55 + "s", animationDuration: 8 + (i % 5) + "s", width: 13 + (i % 4) * 3 } },
+    React.createElement("path", { d: "M15 35C4 27-1 16 3 8C6 1 12 1 15 6C18 1 25 2 27 9C31 18 24 28 15 35Z", fill: ["#e7b9ae", "#f2d5cb", "#d99c93", "#ead3a2"][i % 4] }),
+    React.createElement("path", { d: "M15 33C13 24 13 17 15 10", fill: "none", stroke: "#fff", strokeOpacity: ".45" }))));
+const relatives = ["Shaikh Hussain Patel", "Md Suleman Patel", "Md Yakub Patel", "Md Ameer Patel", "Md Nooh Patel", "Md Sameer Patel"];
+function App() {
+    const [open, setOpen] = useState(false);
+    const [done, setDone] = useState(false);
+    const cover = (React.createElement("div", { className: open ? "intro turn" : "intro", onAnimationEnd: () => setDone(true) },
+        React.createElement("div", { className: "card" },
+            React.createElement("div", { className: "star" }, "\u2726"),
+            React.createElement("p", { className: "ar" }, "\u0628\u0650\u0633\u0652\u0645\u0650 \u0627\u0644\u0644\u064E\u0651\u0647\u0650 \u0627\u0644\u0631\u064E\u0651\u062D\u0652\u0645\u064E\u0670\u0646\u0650 \u0627\u0644\u0631\u064E\u0651\u062D\u0650\u064A\u0645\u0650"),
+            React.createElement("span", { className: "kick" }, "A WEDDING INVITATION"),
+            React.createElement("h1", null, "Allah\u2019s Name to commence with, the Most Gracious, the Most Merciful."),
+            React.createElement("p", null, "Together with our families, we invite you to share in the joy of this blessed occasion."),
+            React.createElement("button", { className: "open", onClick: () => { setOpen(true); window.scrollTo(0, 0); } }, "OPEN INVITATION \u00A0 \u2727"),
+            React.createElement("span", { className: "kick" }, "WITH LOVE & DUAS"))));
+    if (!open)
+        return cover;
+    return (React.createElement("main", null,
+        !done && cover,
+        React.createElement(Petals, null),
+        React.createElement("section", { className: "green" },
+            React.createElement("p", { className: "ar big" }, "\u0648\u064E\u062E\u064E\u0644\u064E\u0642\u0652\u0646\u064E\u0627\u0643\u064F\u0645\u0652 \u0623\u064E\u0632\u0652\u0648\u064E\u0627\u062C\u064B\u0627"),
+            React.createElement("p", { className: "lead" }, "\u201CAnd (We) have created you in pairs\u201D"),
+            React.createElement(Rule, null),
+            React.createElement("h2", null,
+                "Two hearts.",
+                React.createElement("br", null),
+                "One beautiful journey."),
+            React.createElement("p", null, "With gratitude to Allah and the blessings of our families, we invite you to witness the beginning of a new chapter. Your presence and duas will make this occasion even more special.")),
+        React.createElement("section", null,
+            React.createElement("h3", null, "Mrs. & Mr. Ismail Omer Patel"),
+            React.createElement("p", null, "invite you to the wedding ceremony of our beloved daughter"),
+            React.createElement("h1", null, "Dr. Afra Farheen"),
+            React.createElement("p", { className: "with" }, "with"),
+            React.createElement("h1", null, "Muhammad Shadab Ahmed"),
+            React.createElement("p", null, "son of Janab Muhammed Mahmood Ali Pardhan")),
+        React.createElement("section", { className: "green small" },
+            React.createElement("span", { className: "label" }, "With best compliments from friends & family"),
+            React.createElement("div", { className: "people" }, relatives.map(n => React.createElement("span", { key: n }, n)))),
+        React.createElement("section", null,
+            React.createElement("span", { className: "label" }, "Save the date"),
+            React.createElement("h2", null, "The wedding celebration"),
+            React.createElement("article", null,
+                React.createElement("span", { className: "label" }, "Nikah"),
+                React.createElement("h3", null, "Monday, 11 January 2027"),
+                React.createElement("p", null,
+                    "3rd Shabaan 1448 H",
+                    React.createElement("br", null),
+                    "After Namaz-e-Asar",
+                    React.createElement("br", null),
+                    "Masjid-e-Noor-e-Illahi",
+                    React.createElement("br", null),
+                    "Milat Nagar, Gulbarga, Karnataka"),
+                React.createElement("a", { target: "_blank", rel: "noreferrer", href: map("Masjid-e-Noor-e-Illahi, Milat Nagar, Gulbarga, Karnataka") }, "View Nikah location \u2197")),
+            React.createElement("article", null,
+                React.createElement("span", { className: "label" }, "Dinner reception"),
+                React.createElement("h3", null, "Vintage Palace Function Hall"),
+                React.createElement("p", null,
+                    "8:30 PM",
+                    React.createElement("br", null),
+                    "Near Tipu Sultan College, Ring Road, Gulbarga, Karnataka"),
+                React.createElement("a", { target: "_blank", rel: "noreferrer", href: map("Vintage Palace Function Hall, Near Tipu Sultan College, Ring Road, Gulbarga, Karnataka") }, "View reception location \u2197"))),
+        React.createElement("section", { className: "green" },
+            React.createElement("h2", null, "Request for duas"),
+            React.createElement("p", { className: "ar" }, "\u0628\u064E\u0627\u0631\u064E\u0643\u064E \u0627\u0644\u0644\u0647\u064F \u0644\u064E\u0643\u064F\u0645\u064E\u0627 \u0648\u064E\u0628\u064E\u0627\u0631\u064E\u0643\u064E \u0639\u064E\u0644\u064E\u064A\u0652\u0643\u064F\u0645\u064E\u0627 \u0648\u064E\u062C\u064E\u0645\u064E\u0639\u064E \u0628\u064E\u064A\u0652\u0646\u064E\u0643\u064F\u0645\u064E\u0627 \u0641\u0650\u064A \u062E\u064E\u064A\u0652\u0631\u064D"),
+            React.createElement("p", null, "May Allah bless you both, shower His blessings upon you, and unite you in goodness."),
+            React.createElement(Rule, null),
+            React.createElement("p", null, "Please remember the couple in your duas."))));
+}
+ReactDOM.createRoot(document.getElementById("root")).render(React.createElement(App, null));
+</script></body></html>
